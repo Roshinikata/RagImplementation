@@ -6,11 +6,15 @@ from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
+from dotenv import load_dotenv
 
 # ---------------------------
 # SETUP API KEY
 # ---------------------------
-os.environ["GOOGLE-API-KEY"] = "AIzaSyBglmqHPXON5gYiRYAtHhi1iG9FECczJcA"
+load_dotenv()
+
+hf_token = os.getenv("GOOGLE-API-KEY")
+os.environ["GOOGLE-API-KEY"] = hf_token
 # ---------------------------
 # LOAD DOCUMENT
 # ---------------------------

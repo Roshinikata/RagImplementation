@@ -13,5 +13,4 @@ chromadb==0.4.22
 langchain
 langchain-community
 langchain-core
-
-
+python-dotenv>=1.0.1
